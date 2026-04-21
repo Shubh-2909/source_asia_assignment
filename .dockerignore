@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.*
+!.env.example
+*.log
+docs
+README.md
+.git
+.gitignore
